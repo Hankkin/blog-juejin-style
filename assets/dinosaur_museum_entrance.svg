@@ -1,0 +1,38 @@
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" aria-label="恐龙博物馆门头设计，含清晰恐龙轮廓">
+  <defs>
+    <pattern id="stonePattern" width="60" height="60" patternUnits="userSpaceOnUse">
+      <rect width="60" height="60" fill="#bdbdbd"/>
+      <rect x="0" y="0" width="60" height="60" fill="none" stroke="#9b9b9b" stroke-width="2"/>
+    </pattern>
+    <linearGradient id="headerGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffd39b"/>
+      <stop offset="100%" stop-color="#f4a460"/>
+    </linearGradient>
+  </defs>
+
+  <!-- 背景：石材纹理 -->
+  <rect width="1200" height="800" fill="url(#stonePattern)" />
+
+  <!-- 顶部标识 -->
+  <rect x="0" y="0" width="1200" height="150" fill="url(#headerGrad)" />
+  <text x="600" y="92" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#2b2b2b" font-weight="bold">恐龙博物馆</text>
+  <text x="600" y="128" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#2b2b2b">DINOSAUR MUSEUM</text>
+
+  <!-- 门拱/门头主体（简化拱门造型） -->
+  <g transform="translate(100,140)">
+    <path d="M200,420 L980,420 L980,260 Q660,120 610,120 Q560,120 420,260 Z" fill="#d9d9d9" stroke="#8a8a8a"/>
+  </g>
+
+  <!-- 玻璃窗内的恐龙轮廓（清晰可辨识） -->
+  <g transform="translate(140,170)">
+    <!-- inner glass panel -->
+    <rect x="180" y="60" width="880" height="430" rx="14" ry="14" fill="#0b1e3a" opacity="0.92"/>
+    <!-- 大型恐龙轮廓：简化的霸王龙轮廓（头部、背脊、尾巴、两条腿） -->
+    <path d="M320,320 L360,260 L420,240 L520,260 L600,300 L620,360 L540,400 L500,420 L460,420 L420,380 L360,360 Z" fill="#2f2f2f"/>
+    <!-- 次要恐龙轮廓（更小，作为装饰） -->
+    <path d="M700,360 L740,320 L780,300 L810,320 L800,360 L780,380 L740,380 Z" fill="#2f2f2f"/>
+  </g>
+
+  <!-- 底部阴影 -->
+  <ellipse cx="600" cy="760" rx="520" ry="40" fill="#000" opacity="0.15"/>
+</svg>
